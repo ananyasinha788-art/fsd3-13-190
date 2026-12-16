@@ -2,11 +2,8 @@ import React from 'react'
 
 const Product = () => {
   return (
-    <div>
-      
-    </div>
+    <div>Product</div>
   )
 }
 
 export default Product
-
